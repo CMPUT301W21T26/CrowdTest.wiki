@@ -1,5 +1,43 @@
 # CrowdTest Product Backlog
 
+## Story number: 01.01.01
+
+Rationale: Publish an experiment with a description, a region, and a minimum number of trials.
+
+Story points: 
+
+Risk level: 
+
+Status: Not started
+
+## Story number: 01.02.01
+
+Rationale: Unpublish an experiment
+
+Story points: 
+
+Risk level: 
+
+Status: Not started
+
+## Story number: 01.03.01
+
+Rationale: Finalize and archive the experiment. The results are available for viewing but new ones cannot be added. 
+
+Story points: 
+
+Risk level: 
+
+Status: Not started 
+
+## Story number: 01.04.01
+
+Rationale: Owners can subscribe to an experiment to participate in it. 
+
+Story points: 
+
+Risk level: 
+
 ## Story number: 01.05.01
 
 Rationale: Execute trials for an experiment and upload them. This is important as it allows the experimenter to share their trial results
