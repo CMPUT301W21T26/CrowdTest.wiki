@@ -40,7 +40,7 @@ Risk level: Low
 
 Status: Not started
 
-## Story number: US 01.09.01
+## Story number: 01.09.01
 
 Rationale: Experimenter can observe stats: quartiles, median, mean, stdev. This is important so the experimenter can analyze the data values.
 
