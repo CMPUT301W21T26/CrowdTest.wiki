@@ -38,6 +38,8 @@ Story points:
 
 Risk level: 
 
+Status: Not started
+
 ## Story number: 01.05.01
 
 Rationale: Execute trials for an experiment and upload them. This is important as it allows the experimenter to share their trial results
