@@ -61,6 +61,38 @@ Risk level:
 Status: Not complete
 
 
+## Story Number:  04.01.01
+
+Rationale: Experimenters can register/create their own unique user profile to distinguish themselves from other users
+
+Story Points: 
+
+Risk Level: High
+
+Status: Not Complete
+
+
+## Story Number: 04.02.01
+
+Rationale: Experimenters can edit their profile to change certain information about themselves to keep up to date
+
+Story Points: 
+
+Risk Level: Medium
+
+Status: Not Complete
+
+
+## Story Number: 04.03.01
+
+Rationale: Experimenters can view the user profile of another experimenter (including themselves) to learn more about the user 
+
+Story Points: 
+
+Risk Level: Medium
+
+Status: Not Complete
+
 
 ## Story number: 05.01.01
 
