@@ -160,7 +160,7 @@ Status: Not complete
 
 Rationale: Experimenters can register/create their own unique user profile to distinguish themselves from other users
 
-Story Points: 10
+Story Points: 5
 
 Risk Level: High
 
@@ -171,7 +171,7 @@ Status: Not Complete
 
 Rationale: Experimenters can edit their profile to change certain information about themselves to keep up to date
 
-Story Points: 5
+Story Points: 3
 
 Risk Level: Medium
 
@@ -182,7 +182,7 @@ Status: Not Complete
 
 Rationale: Experimenters can view the user profile of another experimenter (including themselves) to learn more about the user 
 
-Story Points: 5
+Story Points: 7
 
 Risk Level: Medium
 
