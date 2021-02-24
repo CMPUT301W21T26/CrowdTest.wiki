@@ -86,7 +86,7 @@ Status: Not Started
 
 ## Story number: 03.02.01
 
-Rationale: Experimenter can increment counts for trials they are subscribed to
+Rationale: Experimenter can scan QR code to indicate success of failure or increment counts for trials they are subscribed to
 
 Risk level: 
 
