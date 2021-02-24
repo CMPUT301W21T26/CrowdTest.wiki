@@ -151,3 +151,35 @@ Rationale: Search results display each experiment with its description, owner us
 Risk level: 
 
 Status: Not complete
+
+## Story number:US 06.01.01
+
+Rationale: Enable or disable required geo-location for an experimental trial. This is important because not all experimental trials will need to take track of location data (e.g. arbitrary coin flip vs. temperature measurement data in a specific area).
+
+Risk level: 
+
+Status: Not complete
+
+## Story number: US 06.02.01
+
+Rationale: Important for experimental trials that require locational data. Purpose is to add geo-location to an experimental trial (the experimental trial must have geo-locations enabled).
+
+Risk level: 
+
+Status: Not complete
+
+## Story number: US 06.03.01
+
+Rationale: Alert the experimenter that their geo-location is being recorded and will be submitted in experimental trial metadata. Important for experimenter to know for privacy/confidentiality reasons? (from course forum, https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1661372).
+
+Risk level: 
+
+Status: Not complete
+
+## Story number: 06.04.01
+
+Rationale: View map of all geo-locations of an experiment (experiment must have geo-locations enabled). Important for experimenters working on location-specific experiments
+
+Risk level: 
+
+Status: Not complete
