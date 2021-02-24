@@ -83,39 +83,6 @@ Risk level: Low
 
 Status: Not Started
 
-
-## Story Number:  04.01.01
-
-Rationale: Experimenters can register/create their own unique user profile to distinguish themselves from other users
-
-Story Points: 
-
-Risk Level: High
-
-Status: Not Complete
-
-
-## Story Number: 04.02.01
-
-Rationale: Experimenters can edit their profile to change certain information about themselves to keep up to date
-
-Story Points: 
-
-Risk Level: Medium
-
-Status: Not Complete
-
-
-## Story Number: 04.03.01
-
-Rationale: Experimenters can view the user profile of another experimenter (including themselves) to learn more about the user 
-
-Story Points: 
-
-Risk Level: Medium
-
-Status: Not Complete
-
 ## Story number: US 06.01.01
 
 Rationale: Enable or disable required geo-location for an experimental trial. This is important because not all experimental trials will need to take track of location data (e.g. arbitrary coin flip vs. temperature measurement data in a specific area).
