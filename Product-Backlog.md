@@ -127,11 +127,11 @@ Status: Not Started
 
 ## Story number: 03.01.01
 
-Rationale: Experimenter being able to generate QR codes for a specific experiment and trial result (For instance a pass for a binomial trial subscribed to)
+Rationale: Experimenter being able to generate QR codes for a specific experiment and trial result (For instance a pass for a binomial trial they are subscribed to)
 
 Story Points / Estimate:
 
-Risk level: Low
+Risk level: Medium
 
 Status: Not Started
 
@@ -202,11 +202,11 @@ Status: Not complete
 
 Rationale: Experimenter should have search results display each experiment with its description, owner username and status
 
-Story points:
+Story points: 
 
-Risk level:
+Risk level: High
 
-Story points:
+Status: Not Complete
 
 Status: Not complete
 
