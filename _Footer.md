@@ -59,3 +59,22 @@ Rationale: Experimenter can register an arbitrary bar code to act as a specific 
 Risk level: 
 
 Status: Not complete
+
+
+
+## Story number: 05.01.01
+
+Rationale: Experimenter can specify a keyword and search for all available experiments that contain it
+
+Risk level: 
+
+Status: Not complete
+
+
+## Story number: 05.02.01
+
+Rationale: Search results display each experiment with its description, owner username and status
+
+Risk level: 
+
+Status: Not complete
