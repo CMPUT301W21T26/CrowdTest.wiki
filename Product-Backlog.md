@@ -47,7 +47,7 @@ Status: Not started
 
 ## Story Number: 01.05.01
 
-Rationale: Execute trials for an experiment and upload them. This is important as it allows the experimenter to share their trial results
+Rationale: Experimenters can execute trials for an experiment and upload them. This is important as it allows the experimenter to share their trial results
 
 Story Points / Estimate: 
 
@@ -58,7 +58,7 @@ Status: Not started
 
 ## Story Number: 01.06.01
 
-Rationale: Display histograms of trial results. This is important as it allows the user to see a visual representation of a trial's results.
+Rationale: Owners or Experimenters can see histograms of trial results. This is important as it allows the user to see a visual representation of a trial's results.
 
 Story Points / Estimate: 
 
@@ -69,7 +69,7 @@ Status: Not started
 
 ## Story Number: 01.07.01
 
-Rationale: Display plots of the trial results over time. This is important as it allows the user to associate trial results to a specific time
+Rationale: Owners or Experimenters can see plots of the trial results over time. This is important as it allows the user to associate trial results to a specific time
 
 Story Points / Estimate: 
 
@@ -80,7 +80,7 @@ Status: Not started
 
 ## Story Number: 01.08.01
 
-Rationale: Ability to ignore certain experimenters results., This allows for the experiment owner to focus on real data if an experimenter is uploading false results.
+Rationale: Owners have the ability to ignore certain experimenters results. This allows for the experiment owner to focus on real data if an experimenter is uploading false results.
 
 Story Points / Estimate: 
 
@@ -91,7 +91,7 @@ Status: Not started
 
 ## Story Number: 01.09.01
 
-Rationale: Experimenter can observe stats: quartiles, median, mean, stdev. This is important so the experimenter can analyze the data values.
+Rationale: Owners or Experimenters can observe stats: quartiles, median, mean, stdev. This is important so the experimenter can analyze the data values.
 
 Story Points / Estimate: 
 
@@ -102,7 +102,7 @@ Status: Not complete
 
 ## Story Number: 02.01.01
 
-Rationale: Experimenter being able to ask question about an experiment.
+Rationale: Experimenter can ask a question about an experiment.
 
 Story Points / Estimate: 
 
@@ -114,7 +114,7 @@ Status: Not Started
 
 ## Story Number: 02.02.01
 
-Rationale: Experimenter/Owner being able to ask for a permission to reply to a questions in an experiment.
+Rationale: Experimenter/Owner can ask for a permission to reply to a questions in an experiment.
 
 Story Points / Estimate: 
 
@@ -125,7 +125,7 @@ Status: Not Started
 
 ## Story Number: 02.03.01
 
-Rationale: Experimenter/Owner being able to browse questions and replies of an experiment
+Rationale: Experimenter/Owner can browse questions and replies of an experiment
 
 Story Points / Estimate: 
 
@@ -136,7 +136,7 @@ Status: Not Started
 
 ## Story Number: 03.01.01
 
-Rationale: Experimenter being able to generate QR codes for a specific experiment and trial result (For instance a pass for a binomial trial they are subscribed to)
+Rationale: Experimenter can generate QR codes for a specific experiment and trial result (For instance a pass for a binomial trial they are subscribed to)
 
 Story Points / Estimate: 
 
@@ -169,7 +169,7 @@ Status: Not complete
 
 ## Story Number:  04.01.01
 
-Rationale: Experimenters can register/create their own unique user profile to distinguish themselves from other users
+Rationale: Owners or Experimenters can register/create their own unique user profile to distinguish themselves from other users. This profile should include a unique user name and contact information.
 
 Story Points / Estimate: 5
 
@@ -180,7 +180,7 @@ Status: Not Complete
 
 ## Story Number: 04.02.01
 
-Rationale: Experimenters can edit their profile to change certain information about themselves to keep up to date
+Rationale: Owners or Experimenters can edit their contact information and keep their profile up to date
 
 Story Points / Estimate: 3
 
@@ -191,7 +191,7 @@ Status: Not Complete
 
 ## Story Number: 04.03.01
 
-Rationale: Experimenters can view the user profile of another experimenter (including themselves) to learn more about the user 
+Rationale: Owners or Experimenters can view the user profile of another experimenter (including themselves) to learn more about the user 
 
 Story Points / Estimate: 7
 
@@ -202,7 +202,7 @@ Status: Not Complete
 
 ## Story Number: 05.01.01
 
-Rationale: Experimenter can specify a keyword and search for all available experiments that contain it
+Rationale: Experimenters can specify a keyword and search for all available experiments that contain it
 
 Story Points / Estimate: 
 
@@ -224,7 +224,7 @@ Status: Not Complete
 
 ## Story Number: 06.01.01
 
-Rationale: Enable or disable required geo-location for an experimental trial. This is important because not all experimental trials will need to take track of location data, or should have its location protected (e.g. arbitrary coin flip vs. temperature measurement data in a specific area).
+Rationale: Owners can Enable or disable required geo-location for an experimental trial. This is important because not all experimental trials will need to take track of location data, or should have its location protected (e.g. arbitrary coin flip vs. temperature measurement data in a specific area).
 
 Story Points / Estimate: 
 
@@ -235,7 +235,7 @@ Status: Not complete
 
 ## Story Number: 06.02.01
 
-Rationale: Add geo-location to an experimental trial (the experimental trial must have geo-locations enabled). Important for experimental trials that require locational data.
+Rationale: Experimenters can add geo-location to an experimental trial (the experimental trial must have geo-locations enabled). Important for experimental trials that require locational data.
 
 Story Points / Estimate: 
 
@@ -257,7 +257,7 @@ Status: Not complete
 
 ## Story Number: 06.04.01
 
-Rationale: View map of all geo-locations of an experiment (experiment must have geo-locations enabled). Important for experimenters working on location-specific experiments
+Rationale: Experimenter can view map of all geo-locations of an experiment (experiment must have geo-locations enabled). Important for experimenters working on location-specific experiments
 
 Story Points / Estimate: 
 
