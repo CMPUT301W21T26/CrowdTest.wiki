@@ -224,11 +224,11 @@ Status: Not Complete
 
 ## Story Number: 06.01.01
 
-Rationale: Owners can Enable or disable required geo-location for an experimental trial. This is important because not all experimental trials will need to take track of location data, or should have its location protected (e.g. arbitrary coin flip vs. temperature measurement data in a specific area).
+Rationale: Owners can Enable or disable required geo-location for an experimental trial. This is important because not all experimental trials will need to take track of location data, or should have its location protected (e.g. arbitrary coin flip vs. temperature measurement data in a specific area, course forum: "The owner chooses if the experiment is geolocation enabled").
 
 Story Points / Estimate: 
 
-Risk level: 
+Risk level: High
 
 Status: Not complete
 
@@ -239,7 +239,7 @@ Rationale: Experimenters can add geo-location to an experimental trial (the expe
 
 Story Points / Estimate: 
 
-Risk level: 
+Risk level: High
 
 Status: Not complete
 
@@ -250,7 +250,7 @@ Rationale: Alert the experimenter that their geo-location is being recorded and 
 
 Story Points / Estimate: 
 
-Risk level: 
+Risk level: High
 
 Status: Not complete
 
@@ -261,6 +261,6 @@ Rationale: Experimenter can view map of all geo-locations of an experiment (expe
 
 Story Points / Estimate: 
 
-Risk level: 
+Risk level: Medium
 
 Status: Not complete
