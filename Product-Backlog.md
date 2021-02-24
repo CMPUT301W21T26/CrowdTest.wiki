@@ -2,41 +2,41 @@
 
 ## Story number: 01.01.01
 
-Rationale: Publish an experiment with a description, a region, and a minimum number of trials.
+Rationale: Owners can publish an experiment with a description, a region, and a minimum number of trials.
 
 Story points: 
 
-Risk level: 
+Risk level: High 
 
 Status: Not started
 
 ## Story number: 01.02.01
 
-Rationale: Unpublish an experiment
+Rationale: Owners can unpublish an experiment
 
 Story points: 
 
-Risk level: 
+Risk level: High
 
 Status: Not started
 
 ## Story number: 01.03.01
 
-Rationale: Finalize and archive the experiment. The results are available for viewing but new ones cannot be added. 
+Rationale: Owners can finalize and archive the experiment. This means that results are available for viewing but new ones cannot be added. 
 
 Story points: 
 
-Risk level: 
+Risk level: Medium
 
 Status: Not started 
 
 ## Story number: 01.04.01
 
-Rationale: Owners can subscribe to an experiment to participate in it. 
+Rationale: Owners or Experimenters can subscribe to an experiment to participate in it. 
 
 Story points: 
 
-Risk level: 
+Risk level: High
 
 Status: Not started
 
@@ -135,18 +135,23 @@ Risk level: Low
 
 Status: Not Started
 
-
 ## Story number: 03.02.01
-Rationale: Experimenter can scan QR code to indicate success of failure or increment counts for trials they are subscribed to
 
-Risk level:
+Rationale: Experimenter can increment counts for trials they are subscribed to
+
+Story points:
+
+Risk level: High
 
 Status: Not complete
 
 ## Story number: 03.03.01
+
 Rationale: Experimenter can register an arbitrary bar code to act as a specific experiment result for a trial
 
-Risk level:
+Story points:
+
+Risk level: Medium
 
 Status: Not complete
 
@@ -183,20 +188,25 @@ Risk Level: Medium
 
 Status: Not Complete
 
-
 ## Story number: 05.01.01
 
 Rationale: Experimenter can specify a keyword and search for all available experiments that contain it
 
-Risk level:
+Story points:
+
+Risk level: Medium
 
 Status: Not complete
 
 ## Story number: 05.02.01
 
-Rationale: Search results display each experiment with its description, owner username and status
+Rationale: Experimenter should have search results display each experiment with its description, owner username and status
+
+Story points:
 
 Risk level:
+
+Story points:
 
 Status: Not complete
 
