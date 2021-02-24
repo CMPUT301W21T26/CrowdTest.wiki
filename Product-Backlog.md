@@ -1,5 +1,46 @@
 # CrowdTest Product Backlog
 
+## Story number: 01.05.01
+
+Rationale: Execute trials for an experiment and upload them. This is important as it allows the experimenter to share their trial results
+
+Story points: 
+
+Risk level: High
+
+Status: Not started
+
+## Story number: 01.06.01
+
+Rationale: Display histograms of trial results. This is important as it allows the user to see a visual representation of a trial's results.
+
+Story points: 
+
+Risk level: Medium
+
+Status: Not started
+
+## Story number: 01.07.01
+
+Rationale: Display plots of the trial results over time. This is important as it allows the user to associate trial results to a specific time
+
+Story points: 
+
+Risk level: Medium
+
+Status: Not started
+
+## Story number: 01.08.01
+
+Rationale: Ability to ignore certain experimenters results., This allows for the experiment owner to focus on real data if an experimenter is uploading false results.
+
+Story points: 
+
+Risk level: Low
+
+Status: Not started
+
+
 ## Story number: 02.01.01
 
 Rationale: Experimenter being able to ask question about an experiment.
