@@ -42,29 +42,29 @@ Story Points / Estimate:
 
 Risk level: High
 
-Status: Subscribing to an experiment is not done in Storyboard
+Status: Storyboard Done
 
 
 ## Story Number: 01.05.01
 
-Rationale: Experimenters can execute trials for an experiment and upload them. This is important as it allows the experimenter to share their trial results
+Rationale: Experimenters can execute trials for an experiment and upload them. This is important as it allows the experimenter to share their trial results. This prompts a message for the experimenter whether they allow using a geo location if the experiment requires.
 
 Story Points / Estimate: 
 
 Risk level: High
 
-Status: Not started
+Status: Storyboard Done
 
 
 ## Story Number: 01.06.01
 
-Rationale: Owners or Experimenters can see histograms of trial results. This is important as it allows the user to see a visual representation of a trial's results.
+Rationale: Owners or Experimenters can see histograms of trial results. This is important as it allows the user to see a visual representation of a trial's results. Histograms for continues values are implemented categorically. _(Subject to change)_
 
 Story Points / Estimate: 
 
 Risk level: Medium
 
-Status: Storyboard not completed
+Status: Storyboard Done
 
 
 ## Story Number: 01.07.01
@@ -75,7 +75,7 @@ Story Points / Estimate:
 
 Risk level: Medium
 
-Status: Storyboard not completed
+Status: Storyboard Done
 
 
 ## Story Number: 01.08.01
@@ -97,7 +97,7 @@ Story Points / Estimate:
 
 Risk level: 
 
-Status: Storyboard not completed
+Status: Storyboard Done
 
 
 ## Story Number: 02.01.01
@@ -108,8 +108,7 @@ Story Points / Estimate:
 
 Risk level: Medium
 
-Status: Storyboard not completed
-
+Status: Storyboard Done
 
 
 ## Story Number: 02.02.01
@@ -120,7 +119,7 @@ Story Points / Estimate:
 
 Risk level: Medium
 
-Status: Storyboard not completed
+Status: Storyboard Done
 
 
 ## Story Number: 02.03.01
@@ -245,13 +244,13 @@ Status: Storyboard not completed
 
 ## Story Number: 06.03.01
 
-Rationale: Alert the experimenter that their geo-location is being recorded and will be submitted in experimental trial metadata. Important for experimenter to know for privacy/confidentiality reasons? (from course forum, https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1661372).
+Rationale: Alert the experimenter that their geo-location is being recorded and will be submitted in experimental trial metadata. Important for experimenter to know for privacy/confidentiality reasons (from course forum, https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1661372).
 
 Story Points / Estimate: 
 
 Risk level: High
 
-Status: Storyboard not completed
+Status: Storyboard Done
 
 
 ## Story Number: 06.04.01
@@ -262,4 +261,4 @@ Story Points / Estimate:
 
 Risk level: Medium
 
-Status: Storyboard not completed
+Status: Storyboard Done
