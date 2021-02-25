@@ -31,7 +31,7 @@ Story Points / Estimate:
 
 Risk level: Medium
 
-Status: Not started 
+Status: Storyboard Done
 
 
 ## Story Number: 01.04.01
@@ -42,7 +42,7 @@ Story Points / Estimate:
 
 Risk level: High
 
-Status: Not started
+Status: Subscribing to an experiment is not done in Storyboard
 
 
 ## Story Number: 01.05.01
