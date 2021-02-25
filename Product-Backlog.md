@@ -171,7 +171,7 @@ Status: Not complete
 
 ### Story Number:  04.01.01
 
-Rationale: Owners or Experimenters can register/create their own unique user profile to distinguish themselves from other users. This profile should include a unique user name and contact information.
+Rationale: Owners or Experimenters can register/create their own unique user profile to distinguish themselves from other users. This profile should include their contact information as well as their unique username.
 
 Story Points / Estimate: 5
 
