@@ -9,7 +9,7 @@ Story Points / Estimate:
 
 Risk level: High 
 
-Status: Not started
+Status: Storyboard Done
 
 
 ## Story Number: 01.02.01
@@ -20,7 +20,7 @@ Story Points / Estimate:
 
 Risk level: High
 
-Status: Not started
+Status: Storyboard Done
 
 
 ## Story Number: 01.03.01
