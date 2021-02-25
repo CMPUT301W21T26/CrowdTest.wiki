@@ -64,7 +64,7 @@ Story Points / Estimate:
 
 Risk level: Medium
 
-Status: Not started
+Status: Storyboard not completed
 
 
 ## Story Number: 01.07.01
@@ -75,7 +75,7 @@ Story Points / Estimate:
 
 Risk level: Medium
 
-Status: Not started
+Status: Storyboard not completed
 
 
 ## Story Number: 01.08.01
@@ -97,7 +97,7 @@ Story Points / Estimate:
 
 Risk level: 
 
-Status: Not complete
+Status: Storyboard not completed
 
 
 ## Story Number: 02.01.01
@@ -108,7 +108,7 @@ Story Points / Estimate:
 
 Risk level: Medium
 
-Status: Not Started
+Status: Storyboard not completed
 
 
 
@@ -120,7 +120,7 @@ Story Points / Estimate:
 
 Risk level: Medium
 
-Status: Not Started
+Status: Storyboard not completed
 
 
 ## Story Number: 02.03.01
@@ -131,8 +131,7 @@ Story Points / Estimate:
 
 Risk level: Medium
 
-Status: Not Started
-
+Status: Storyboard Done
 
 ## Story Number: 03.01.01
 
@@ -153,7 +152,7 @@ Story Points / Estimate:
 
 Risk level: High
 
-Status: Not complete
+Status: Storyboard not completed
 
 
 ## Story Number: 03.03.01
@@ -175,7 +174,7 @@ Story Points / Estimate: 5
 
 Risk Level: High
 
-Status: Not Complete
+Status: Storyboard not completed
 
 
 ## Story Number: 04.02.01
@@ -186,7 +185,7 @@ Story Points / Estimate: 3
 
 Risk Level: Medium
 
-Status: Not Complete
+Status: Storyboard not completed
 
 
 ## Story Number: 04.03.01
@@ -197,7 +196,7 @@ Story Points / Estimate: 7
 
 Risk Level: Medium
 
-Status: Not Complete
+Status: Storyboard not completed
 
 
 ## Story Number: 05.01.01
@@ -208,7 +207,7 @@ Story Points / Estimate:
 
 Risk level: Medium
 
-Status: Not complete
+Status: Storyboard Done
 
 
 ## Story Number: 05.02.01
@@ -219,7 +218,7 @@ Story Points / Estimate:
 
 Risk level: High
 
-Status: Not Complete
+Status: Storyboard Done
 
 
 ## Story Number: 06.01.01
@@ -230,7 +229,7 @@ Story Points / Estimate:
 
 Risk level: High
 
-Status: Not complete
+Status: Storyboard Done
 
 
 ## Story Number: 06.02.01
@@ -241,7 +240,7 @@ Story Points / Estimate:
 
 Risk level: High
 
-Status: Not complete
+Status: Storyboard not completed
 
 
 ## Story Number: 06.03.01
@@ -252,7 +251,7 @@ Story Points / Estimate:
 
 Risk level: High
 
-Status: Not complete
+Status: Storyboard not completed
 
 
 ## Story Number: 06.04.01
@@ -263,4 +262,4 @@ Story Points / Estimate:
 
 Risk level: Medium
 
-Status: Not complete
+Status: Storyboard not completed
