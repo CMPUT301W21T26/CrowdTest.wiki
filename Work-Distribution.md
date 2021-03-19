@@ -3,7 +3,9 @@
 * Added to Product Backlog
 * Developed UML Diagram
 ### Nick
-* 
+* Added to Produce Backlog
+* Worked on Storyboard
+* Helped with developing initial UML diagram
 ### Gabriela
 * Worked on the Product Backlog and Storyboard
 * Assisted in developing the UML
@@ -19,7 +21,11 @@
 * Implemented the activities and layouts for displaying User Profiles and editing user profiles
 * Updated UML diagram
 ### Nick
-* 
+* Created and implemented initial model classes
+* Created and implemented manager classes for interfacing model classes with Firestore database
+* Developed unit tests for model classes
+* Aided in documentation of all code for generated Javadoc
+* Help revise UML diagram as per codebase implementation and changes
 ### Gabriela
 * Implemented Activities, layouts and code for viewing Experiments
 * Implemented the unpublish experiment functionality in the GUI
