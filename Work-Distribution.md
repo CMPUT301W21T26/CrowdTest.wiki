@@ -29,9 +29,9 @@
 ### Parham
 * 
 ### Nafisa
-* 
+* Implemented Activities, layouts and code for creating new Experiments (worked together)
 ### Nathan
-* Implemented Activities, layouts and code for creating new Experiments
+* Implemented Activities, layouts and code for creating new Experiments (worked together)
 * Made small attribute and setter/getter changes to Experiment class
 # Part 4
 ### Cole
