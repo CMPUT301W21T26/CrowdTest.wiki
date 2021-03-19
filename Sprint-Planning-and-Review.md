@@ -8,6 +8,7 @@ The team met after Project Part 2 was done to discuss the next steps for develop
     * [US 01.01.01 [E] Publish an experiment (Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/7) - Nick
 * March 8th - March 14th
     * [US 04.01.01 [U] Unique username and contact information](https://github.com/CMPUT301W21T26/CrowdTest/issues/22) - Cole
+    * [US 04.01.01 [U] Generate a unique userID](https://github.com/CMPUT301W21T26/CrowdTest/issues/37) - Gabriela
     * [US 01.01.01 [U] Owners can create an experiment ](https://github.com/CMPUT301W21T26/CrowdTest/issues/40) - Nafisa
     * [US 01.02.01 [E] Unpublish an experiment (Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/8) - Nick
 * March 15th - March 21st
