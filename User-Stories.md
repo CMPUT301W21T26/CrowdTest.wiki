@@ -42,19 +42,19 @@
 
 [US 04.03.01 [U] Retrieve and show profile of others and themselves (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/24)
 
-US 04.04.01 [U] Do not want to log in with username and password (Owner/Experimenter)
+[US 04.04.01 [U] Do not want to log in with username and password (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/81)
 
 ### Searching
-US 05.01.01 [S] Enter a keyword and search for experiments (Experimenter)
+[US 05.01.01 [S] Enter a keyword and search for experiments (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/25)
 
-US 05.02.01 [S] Search results show description, owner, and status for each experiment (Experimenter)
+[US 05.02.01 [S] Search results show description, owner, and status for each experiment (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/26)
 
 ### Location
-US 06.01.01 [L] Specify if Geo-location is required for trials (Owner)
+[US 06.01.01 [L] Specify if Geo-location is required for trials (Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/27)
 
-US 06.02.01 [L] Add Geo-location for trials that need it (Experimenter)
+[US 06.02.01 [L] Add Geo-location for trials that need it (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/28)
 
-US 06.03.01 [L] Be warned about geo-location (Experimenter)
+[US 06.03.01 [L] Be warned about geo-location (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/projects/4)
 
-US 06.04.01 [L] See a map of geo-locations (Experimenter)
+[US 06.04.01 [L] See a map of geo-locations (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/30)
 
