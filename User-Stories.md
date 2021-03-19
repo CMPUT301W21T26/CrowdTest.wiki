@@ -30,17 +30,17 @@
 
 [US 03.01.01 [QR] Generate QR codes (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/19)
 
-[US 03.02.01 [QR] Scan QR codes to record a result (Experimenter)]
+[US 03.02.01 [QR] Scan QR codes to record a result (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/80)
 
-US 03.03.01 [QR] Register a custom bar code as trial result (Experimenter)
+[US 03.03.01 [QR] Register a custom bar code as trial result (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/21)
 
 ### User Profile
 
-US 04.01.01 [U] Unique username and contact information (Owner/Experimenter)
+[US 04.01.01 [U] Unique username and contact information (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/22)
 
-US 04.02.01 [U] Edit the contact information (Owner/Experimenter)
+[US 04.02.01 [U] Edit the contact information (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/23)
 
-US 04.03.01 [U] Retrieve and show profile (Owner/Experimenter)
+[US 04.03.01 [U] Retrieve and show profile of others and themselves (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/24)
 
 US 04.04.01 [U] Do not want to log in with username and password (Owner/Experimenter)
 
