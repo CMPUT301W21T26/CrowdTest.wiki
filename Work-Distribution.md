@@ -15,8 +15,8 @@
 * 
 # Part 3
 ### Cole
-* Updated Github Wiki for improved structure
-* Activities and GUI's for users to view and edit their user profiles 
+* Created pages [Home, Sprint Planning and Review, UML Diagrams, User Interface Mockups and Storyboard, Work Distribution] on Github Wiki
+* Implemented the activities and layouts for displaying User Profiles and editing user profiles
 * Updated UML diagram
 ### Nick
 * 
