@@ -20,13 +20,11 @@
 ### Nick
 * 
 ### Gabriela
-* Implemented Activities, layouts and code for viewing all Experiments
-* Implemented search for experiment functionality
-* Created ExperimentListActivity that allows Experimenters to view their owned and subscribed experiments
+* Implemented Activities, layouts and code for viewing Experiments
 * Implemented the unpublish experiment functionality in the GUI
 * Created the User Stories page on the wiki
 * Fixed bugs for Create Experiment functionality, added methods to Experiment Manager for updating and accessing Firestore values
-
+* Implemented persistent data use for User login (without password or username input)
 ### Parham
 * 
 ### Nafisa
