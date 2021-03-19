@@ -20,17 +20,17 @@
 
 ### Questions
 
-US 02.01.01 [Q] Ask a question about an experiment (Experimenter)
+[US 02.01.01 [Q] Ask a question about an experiment (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/16)
 
-US 02.02.01 [Q] Ask to reply to questions about an experiment (Experimenter/Owner)
+[US 02.02.01 [Q] Ask to reply to questions about an experiment (Experimenter/Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/18)
 
-US 02.03.01 [Q] Browse questions and replies about an experiment (Experimenter/Owner)
+[US 02.03.01 [Q] Browse questions and replies about an experiment (Experimenter/Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/17)
 
 ### QR Codes
 
-US 03.01.01 [QR] Generate QR codes (Experimenter)
+[US 03.01.01 [QR] Generate QR codes (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/19)
 
-US 03.02.01 [QR] Scan QR codes to record a result (Experimenter)
+[US 03.02.01 [QR] Scan QR codes to record a result (Experimenter)]
 
 US 03.03.01 [QR] Register a custom bar code as trial result (Experimenter)
 
