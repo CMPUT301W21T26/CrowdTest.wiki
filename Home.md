@@ -12,7 +12,7 @@
 * Work Distribution
 # Project Part 3 Deliverable's
 * TA Feedback
-* Product Backlog
+* [Product Backlog](https://github.com/CMPUT301W21T26/CrowdTest/wiki/Product-Backlog)
 * UML Diagram
 * Storyboard
 * JavaDoc
@@ -20,7 +20,7 @@
 * Work Distribution
 # Project Part 4 Deliverable's
 * TA Feedback
-* Product Backlog
+* [Product Backlog](https://github.com/CMPUT301W21T26/CrowdTest/wiki/Product-Backlog)
 * UML Diagram
 * Storyboard
 * JavaDoc
