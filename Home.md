@@ -1,5 +1,5 @@
 # Team Members:
-* Cole Milburn - c-milburn
+* Cole Milburn - milburn
 * Nick Diocson - ndiocson
 * Gabriela Landberg Llave - landberg
 * Parham Golestaneh Talaei - 
