@@ -31,7 +31,8 @@
 ### Nafisa
 * 
 ### Nathan
-* 
+* Implemented Activities, layouts and code for creating new Experiments
+* Made small attribute and setter/getter changes to Experiment class
 # Part 4
 ### Cole
 * 
