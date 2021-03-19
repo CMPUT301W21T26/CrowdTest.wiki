@@ -4,7 +4,7 @@
 * Gabriela Landberg Llave - landberg
 * Parham Golestaneh Talaei - 
 * Nafisa Hasan - nafisa
-* Nathan Drapeza - 
+* Nathan Drapeza - drapeza
 # Project Part 2 Deliverable's
 * [Product Backlog](https://github.com/CMPUT301W21T26/CrowdTest/wiki/Product-Backlog)
 * [UML Diagram](https://github.com/CMPUT301W21T26/CrowdTest/wiki/UML-Diagrams)
