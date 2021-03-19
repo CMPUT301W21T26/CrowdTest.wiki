@@ -17,6 +17,7 @@
 ### Cole
 * Updated Github Wiki for improved structure
 * Activities and GUI's for users to view and edit their user profiles 
+* Updated UML diagram
 ### Nick
 * 
 ### Gabriela
