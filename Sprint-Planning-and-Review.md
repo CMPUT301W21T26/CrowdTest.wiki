@@ -4,7 +4,7 @@ The team met after Project Part 2 was done to discuss the next steps for develop
 * March 1st - March 7th
     * [US 04.01.01 [U] Unique username and contact information](https://github.com/CMPUT301W21T26/CrowdTest/issues/22) - Cole
     * [US 01.04.01 [E] Subscribe to an experiment (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/43)- Gabriela
-    * [US 01.01.01 [E] Publish an experiment (Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/7) - Nick, Nafisa, Nathan
+    * [US 01.01.01 [E] Publish an experiment (Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/7) - Nick, Nafisa, Nathan, Gabriela
 * March 8th - March 14th
     * [US 04.01.01 [U] Unique username and contact information](https://github.com/CMPUT301W21T26/CrowdTest/issues/22) - Cole
     * [US 01.01.01 [E] Publish an experiment (Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/7) - Nafisa, Nathan
