@@ -22,7 +22,7 @@
 
 [US 02.01.01 [Q] Ask a question about an experiment (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/16)
 
-[US 02.02.01 [Q] Ask to reply to questions about an experiment (Experimenter/Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/18)
+[US 02.02.01 [Q] Ask or reply to questions about an experiment (Experimenter/Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/18)
 
 [US 02.03.01 [Q] Browse questions and replies about an experiment (Experimenter/Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/17)
 
