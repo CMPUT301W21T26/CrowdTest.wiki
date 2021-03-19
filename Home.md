@@ -3,7 +3,7 @@
 * Nick Diocson - ndiocson
 * Gabriela Landberg Llave - 
 * Parham Golestaneh Talaei - 
-* Nafisa Hasan - 
+* Nafisa Hasan - nafisa
 * Nathan Drapeza - 
 # Project Part 2 Deliverable's
 * Product Backlog
