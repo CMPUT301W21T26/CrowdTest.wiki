@@ -1,6 +1,7 @@
 # Part 2
 ### Cole
-* 
+* Added to Product Backlog
+* Developed UML Diagram
 ### Nick
 * 
 ### Gabriela
