@@ -2,7 +2,7 @@
 * Cole Milburn - milburn
 * Nick Diocson - ndiocson
 * Gabriela Landberg Llave - landberg
-* Parham Golestaneh Talaei - 
+* Parham Golestaneh Talaei - sayedpar
 * Nafisa Hasan - nafisa
 * Nathan Drapeza - drapeza
 # Project Part 2 Deliverable's
