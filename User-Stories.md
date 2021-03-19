@@ -17,3 +17,44 @@ US 01.07.01 [E] See plots of the trial results over time (Owner/Experimenter)
 US 01.08.01 [E] Ignore certain experimenters results (Owner)
 
 US 01.09.01 [E] Observe statistics such as quartiles, median, mean, stdev about current trials (Owner/Experimenter)
+
+### Questions
+
+US 02.01.01 [Q] Ask a question about an experiment (Experimenter)
+
+US 02.02.01 [Q] Ask to reply to questions about an experiment (Experimenter/Owner)
+
+US 02.03.01 [Q] Browse questions and replies about an experiment (Experimenter/Owner)
+
+### QR Codes
+
+US 03.01.01 [QR] Generate QR codes (Experimenter)
+
+US 03.02.01 [QR] Scan QR codes to record a result (Experimenter)
+
+US 03.03.01 [QR] Register a custom bar code as trial result (Experimenter)
+
+### User Profile
+
+US 04.01.01 [U] Unique username and contact information (Owner/Experimenter)
+
+US 04.02.01 [U] Edit the contact information (Owner/Experimenter)
+
+US 04.03.01 [U] Retrieve and show profile (Owner/Experimenter)
+
+US 04.04.01 [U] Do not want to log in with username and password (Owner/Experimenter)
+
+### Searching
+US 05.01.01 [S] Enter a keyword and search for experiments (Experimenter)
+
+US 05.02.01 [S] Search results show description, owner, and status for each experiment (Experimenter)
+
+### Location
+US 06.01.01 [L] Specify if Geo-location is required for trials (Owner)
+
+US 06.02.01 [L] Add Geo-location for trials that need it (Experimenter)
+
+US 06.03.01 [L] Be warned about geo-location (Experimenter)
+
+US 06.04.01 [L] See a map of geo-locations (Experimenter)
+
