@@ -1,6 +1,6 @@
 ### Experiment
 
-US 01.01.01 [E] Publish an experiment (Owner)
+[US 01.01.01 [E] Publish an experiment (Owner)]([#7](//github.com/user/project/issues/7))
 
 US 01.02.01 [E] Unpublish an experiment (Owner)
 
@@ -16,7 +16,7 @@ US 01.07.01 [E] See plots of the trial results over time (Owner/Experimenter)
 
 US 01.08.01 [E] Ignore certain experimenters results (Owner)
 
-US 01.09.01 [E] Observe statistics such as quartiles, median, mean, stdev about current trials (Owner/Experimenter)
+US 01.09.01 [E] Observe statistics about trials (Owner/Experimenter)
 
 ### Questions
 
