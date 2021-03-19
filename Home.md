@@ -6,7 +6,7 @@
 * Nafisa Hasan - nafisa
 * Nathan Drapeza - 
 # Project Part 2 Deliverable's
-* Product Backlog
+* [Product Backlog](https://github.com/CMPUT301W21T26/CrowdTest/wiki/Product-Backlog)
 * UML Diagram
 * Storyboard
 * Work Distribution
