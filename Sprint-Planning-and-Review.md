@@ -13,6 +13,7 @@ The team met after Project Part 2 was done to discuss the next steps for develop
     * [US 01.03.01 [E] End an experiment (Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/9) - Nick
 * March 15th - March 21st
     * [US 04.02.01 [U] Edit the contact information](https://github.com/CMPUT301W21T26/CrowdTest/issues/23) - Cole
+    * [US 01.05.01 [E] Execute trials for an experiment (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/11) - Parham
     * [US 01.01.01 [E] Publish an experiment (Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/7) - Nafisa
     * [US 02.01.01 [Q] Ask a question about an experiment (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/16) - Nick
 
