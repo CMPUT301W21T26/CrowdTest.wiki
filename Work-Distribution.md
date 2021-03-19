@@ -22,10 +22,13 @@
 * Updated UML diagram
 ### Nick
 * Created and implemented initial model classes
-* Created and implemented manager classes for interfacing model classes with Firestore database
-* Developed unit tests for model classes
-* Aided in documentation of all code for generated Javadoc
-* Help revise UML diagram as per codebase implementation and changes
+    * (Experiment, Experimenter, Owner, UserProfile, Comment, Question, Reply)
+* Created and implemented manager classes for interfacing model classes with Firestore database 
+    * (DatabaseManager, ExperimentManager, ExperimenterManager, CommentManager)
+* Developed initial unit tests for model classes
+    * (MockClassCreator, ExperimentTest, ExperimenterTest, UserProfileTest, CommentTest)
+* Aided in documentation for model and manager classes for generated Javadoc
+* Helped revise UML diagram as per actual implementation and and updates from Part 2
 ### Gabriela
 * Implemented Activities, layouts and code for viewing Experiments
 * Implemented the unpublish experiment functionality in the GUI
