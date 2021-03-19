@@ -1,6 +1,6 @@
 ### Experiment
 
-[US 01.01.01 [E] Publish an experiment (Owner)]([#7](//github.com/user/project/issues/7))
+[US 01.01.01 [E] Publish an experiment (Owner)](//github.com/user/project/issues/7)
 
 US 01.02.01 [E] Unpublish an experiment (Owner)
 
