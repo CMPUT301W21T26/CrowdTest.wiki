@@ -10,7 +10,7 @@
 ### Parham
 * 
 ### Nafisa
-* 
+* Developed UML Diagram
 ### Nathan
 * 
 # Part 3
