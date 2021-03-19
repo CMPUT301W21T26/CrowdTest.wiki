@@ -14,7 +14,8 @@
 * 
 # Part 3
 ### Cole
-* 
+* Updated Github Wiki for improved structure
+* Activities and GUI's for users to view and edit their user profiles 
 ### Nick
 * 
 ### Gabriela
