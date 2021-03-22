@@ -40,7 +40,6 @@
 ### Nafisa
 * Implemented Activities, layouts and code for creating new Experiments (worked together)
 * Aided in creating unit tests for model classes
-* Helped with the sprints page on the wiki
 ### Nathan
 * Implemented Activities, layouts and code for creating new Experiments (worked together)
 * Made small attribute and setter/getter changes to Experiment class
