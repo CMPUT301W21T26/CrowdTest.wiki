@@ -28,7 +28,7 @@
 * Developed initial unit tests for model classes
     * (MockClassCreator, ExperimentTest, ExperimenterTest, UserProfileTest, CommentTest)
 * Aided in documentation for model and manager classes for generated Javadoc
-* Helped revise UML diagram as per actual implementation and and updates from Part 2
+* Helped revise UML diagram as per actual implementation and updates from Part 2
 ### Gabriela
 * Implemented Activities, layouts and code for viewing Experiments
 * Implemented the unpublish experiment functionality in the GUI
