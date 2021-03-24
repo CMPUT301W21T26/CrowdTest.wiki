@@ -12,6 +12,7 @@
 ### Parham
 * 
 ### Nafisa
+* Added to Product Backlog
 * Developed UML Diagram
 ### Nathan
 * Added to Product Backlog
