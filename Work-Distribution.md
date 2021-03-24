@@ -3,7 +3,7 @@
 * Added to Product Backlog
 * Developed UML Diagram
 ### Nick
-* Added to Produce Backlog
+* Added to Product Backlog
 * Worked on Storyboard
 * Helped with developing initial UML diagram
 ### Gabriela
@@ -14,7 +14,8 @@
 ### Nafisa
 * Developed UML Diagram
 ### Nathan
-* 
+* Added to Product Backlog
+* Helped with developing UML diagram
 # Part 3
 ### Cole
 * Created pages [Home, Sprint Planning and Review, UML Diagrams, User Interface Mockups and Storyboard, Work Distribution] on Github Wiki
