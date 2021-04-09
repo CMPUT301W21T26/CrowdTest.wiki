@@ -47,8 +47,10 @@
 * Made small attribute and setter/getter changes to Experiment class
 # Part 4
 ### Cole
-* Revised User Profile activities
-* Implemented logic and GUI for participation lists, blacklisting users, displaying user contact information
+* Revised GUI methods for User Profile activities
+* Implemented logic and GUI for displaying experiment participants as well as displaying their contact information.
+* Implemented GUI and assisted in logic for blacklisting users from an experiment
+* Brought some pages on the Github Repo Wiki up to date for Project Part 4
 ### Nick
 * 
 ### Gabriela
