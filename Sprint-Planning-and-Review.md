@@ -22,20 +22,28 @@ The team met after Project Part 2 was done to discuss the next steps for develop
 # Part 4
 ### Review
 * March 22nd - March 28th
-    * [US 01.06.01 [E] See histograms of the results (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/12) - 
-    * [US 01.07.01 [E] See plots of the trial results over time (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/13) - 
-    * [US 01.08.01 [E] Ignore certain experimenters results (Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/14) - 
-    * [US 01.09.01 [E] Observe statistics about trials (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/15) - 
-    * [US 02.02.01 [Q] Ask or reply to questions about an experiment (Experimenter/Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/18) - 
-    * [US 02.03.01 [Q] Browse questions and replies about an experiment (Experimenter/Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/17) - 
-    * [US 03.01.01 [QR] Generate QR codes (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/19) - 
-    * [US 03.02.01 [QR] Scan QR codes to record a result (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/80) - 
-    * [US 03.03.01 [QR] Register a custom bar code as trial result (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/21) - 
+    * [US 01.05.01 [E] Execute trials for an experiment (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/11) - Nick
+    * [US 01.06.01 [E] See histograms of the results (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/12) - Gabriela
+    * [US 01.09.01 [E] Observe statistics about trials (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/15) - Gabriela
+    * [US 02.02.01 [Q] Ask or reply to questions about an experiment (Experimenter/Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/18) - Parham
+    * [US 02.03.01 [Q] Browse questions and replies about an experiment (Experimenter/Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/17) - Parham
+    * [US 03.01.01 [QR] Generate QR codes (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/19) - Nathan, Nafisa
     * [US 04.03.01 [U] Retrieve and show profile of others and themselves (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/24) - Cole
     * [US 04.04.01 [U] Do not want to log in with username and password (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/81) - Gabriela
-    * [US 06.01.01 [L] Specify if Geo-location is required for trials (Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/27) - 
-    * [US 06.02.01 [L] Add Geo-location for trials that need it (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/28) - 
-    * [US 06.03.01 [L] Be warned about geo-location (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/projects/4) - 
-    * [US 06.04.01 [L] See a map of geo-locations (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/30) - 
+    * [US 06.01.01 [L] Specify if Geo-location is required for trials (Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/27) - Nathan, Nafisa
+
 * March 29th - April 4th
+    * [US 01.05.01 [E] Execute trials for an experiment (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/11) - Nick
+    * [US 01.06.01 [E] See histograms of the results (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/12) - Gabriela
+    * [US 01.07.01 [E] See plots of the trial results over time (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/13) - Gabriela
+    * [US 01.08.01 [E] Ignore certain experimenters results (Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/14) - Cole, Nick, Gabriela
+    * [US 02.03.01 [Q] Browse questions and replies about an experiment (Experimenter/Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/17) - Parham
+    * [US 03.02.01 [QR] Scan QR codes to record a result (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/80) - Nathan, Nafisa
+    * [US 03.03.01 [QR] Register a custom bar code as trial result (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/21) - Nathan, Nafisa
+    * [US 06.02.01 [L] Add Geo-location for trials that need it (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/28) - Parham
 * April 5th - April 9th
+    * [US 01.08.01 [E] Ignore certain experimenters results (Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/14) - Cole, Nick, Gabriela
+    * [US 03.02.01 [QR] Scan QR codes to record a result (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/80) - Nathan, Nafisa
+    * [US 03.03.01 [QR] Register a custom bar code as trial result (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/21) - Nathan, Nafisa
+    * [US 06.02.01 [L] Add Geo-location for trials that need it (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/28) - Parham
+    * [US 06.04.01 [L] See a map of geo-locations (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/30) - Parham
