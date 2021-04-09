@@ -47,7 +47,8 @@
 * Made small attribute and setter/getter changes to Experiment class
 # Part 4
 ### Cole
-* 
+* Revised User Profile activities
+* Implemented logic and GUI for participation lists, blacklisting users, displaying user contact information
 ### Nick
 * 
 ### Gabriela
