@@ -43,6 +43,7 @@ The team met after Project Part 2 was done to discuss the next steps for develop
     * [US 06.02.01 [L] Add Geo-location for trials that need it (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/28) - Parham
 * April 5th - April 9th
     * [US 01.08.01 [E] Ignore certain experimenters results (Owner)](https://github.com/CMPUT301W21T26/CrowdTest/issues/14) - Cole, Nick, Gabriela
+    * [US 01.07.01 [E] See plots of the trial results over time (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/13) - Gabriela
     * [US 03.02.01 [QR] Scan QR codes to record a result (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/80) - Nathan, Nafisa
     * [US 03.03.01 [QR] Register a custom bar code as trial result (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/21) - Nathan, Nafisa
     * [US 06.02.01 [L] Add Geo-location for trials that need it (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/28) - Parham
