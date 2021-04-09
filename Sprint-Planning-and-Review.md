@@ -21,6 +21,7 @@ The team met after Project Part 2 was done to discuss the next steps for develop
 
 # Part 4
 ### Review
+The team met after Project Part 3 was done to discuss the next steps for developing and finalising the product. Each team member assigned themselves more issues from the TODO board and began development either on their own or with pair programming. The team regularly communicated updates and issues to update team members of progress and solve logical code functionalities.
 * March 22nd - March 28th
     * [US 01.05.01 [E] Execute trials for an experiment (Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/11) - Nick
     * [US 01.06.01 [E] See histograms of the results (Owner/Experimenter)](https://github.com/CMPUT301W21T26/CrowdTest/issues/12) - Gabriela
