@@ -54,7 +54,14 @@
 ### Nick
 * 
 ### Gabriela
-* 
+* Assisted Cole with implementing blacklisted users logic for trials
+* Assisted Nathan with implementing QR codes
+* Assisted Parham with implementing trials
+* Implemented UI and back end in order to display histograms on the Experiment Details page
+* Implemented UI and back end in order to display plots on the Experiment Details page
+* Implemented UI and back end for displaying Experiment statistics on the Experiment Details page
+* Changed code for each experiment type's trial page to update with number of trials on a live basis
+* Adjusted the UML to reflect my changes
 ### Parham
 * 
 ### Nafisa
