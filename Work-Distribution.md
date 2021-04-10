@@ -67,4 +67,6 @@
 ### Nafisa
 * 
 ### Nathan
-* 
+* Implemented QR code and Barcode related activity UI
+* Implemented QR code generator (specific Experiment encoding) and scanner
+* Implemented Custom Barcode scanner (not fully functional)
