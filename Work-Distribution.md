@@ -50,7 +50,7 @@
 * Revised GUI methods for User Profile activities
 * Implemented logic and GUI for displaying experiment participants as well as displaying their contact information.
 * Implemented GUI and assisted in logic for blacklisting users from an experiment
-* Brought some pages on the Github Repo Wiki up to date for Project Part 4
+* Updated the Sprint Review, Storyboard, and UML pages on the Github Repository Wiki for Project Part 4
 ### Nick
 * 
 ### Gabriela
