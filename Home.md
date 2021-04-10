@@ -21,7 +21,7 @@
 # Project Part 4 Deliverable's
 * [TA Feedback Part 3](https://github.com/CMPUT301W21T26/CrowdTest/wiki/TA-Feedback-Part-3)
 * [Product Backlog](https://github.com/CMPUT301W21T26/CrowdTest/projects/4)
-* [UML Diagram](https://github.com/CMPUT301W21T26/CrowdTest/wiki/UML-Diagrams)
+* [UML Diagram](https://github.com/CMPUT301W21T26/CrowdTest/wiki/UML-Diagrams#part-4)
 * [User Interface Mockups and Storyboard](https://github.com/CMPUT301W21T26/CrowdTest/wiki/User-Interface-Mockups-and-Storyboard)
 * JavaDoc
 * [Sprint Records](https://github.com/CMPUT301W21T26/CrowdTest/wiki/Sprint-Planning-and-Review)
