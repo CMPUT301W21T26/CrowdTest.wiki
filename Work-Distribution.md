@@ -52,7 +52,11 @@
 * Implemented GUI and assisted in logic for blacklisting users from an experiment
 * Updated the Sprint Review, Storyboard, and UML pages on the Github Repository Wiki for Project Part 4
 ### Nick
-* 
+* Revised UI for creating a new experiment and added entry validation 
+* Implemented logic for blacklisting experiment participants
+* Updated experiment UI behavior for subscribed and unsubscribed users, blacklisted users, and experiment owners
+* Implemented alert dialog validation and confirmation pop-ups for adding trials to geo-location enabled experiments
+* Updated README with newly implemented code instructions and citations
 ### Gabriela
 * Assisted Cole with implementing blacklisted users logic for trials
 * Assisted Nathan with implementing QR codes
