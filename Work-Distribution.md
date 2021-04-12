@@ -69,7 +69,9 @@
 ### Parham
 * 
 ### Nafisa
-* 
+* Assisted Nathan with QR code generator and debugging errors
+* Created tests for model classes, some controller classes
+* Updated UML diagram 
 ### Nathan
 * Implemented QR code and Barcode GUI
 * Implemented QR code generator (specific Experiment encoding) and scanner
