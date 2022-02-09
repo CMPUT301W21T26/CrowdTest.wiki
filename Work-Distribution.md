@@ -10,7 +10,8 @@
 * Worked on the Product Backlog and Storyboard
 * Assisted in developing the UML
 ### Parham
-* 
+* Worked on Product Backlog 
+* Worked on Storyboard
 ### Nafisa
 * Added to Product Backlog
 * Developed UML Diagram
