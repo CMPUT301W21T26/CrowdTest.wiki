@@ -12,6 +12,10 @@
 ### Parham
 * Worked on Product Backlog 
 * Worked on Storyboard
+* Implemented Experiment manager
+* Implemented location tracker
+* Implemented Experiment page and experiment details UI design
+* Implemented trial manager
 ### Nafisa
 * Added to Product Backlog
 * Developed UML Diagram
