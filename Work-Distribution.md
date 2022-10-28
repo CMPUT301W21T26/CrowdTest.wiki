@@ -43,7 +43,11 @@
 * Fixed bugs for Create Experiment functionality, added methods to Experiment Manager for updating and accessing Firestore values
 * Implemented persistent data use for User login (without password or username input)
 ### Parham
-* 
+* Implemented Experiment and Trial classes
+* Implemented the UI for Experiment Activity
+* Implemented the ability to create new experiments
+* Implemented the ability to submit trials for an experiment
+* Implemented the ability to save experiments/trials to the Firebase
 ### Nafisa
 * Implemented Activities, layouts and code for creating new Experiments (worked together)
 * Aided in creating unit tests for model classes
@@ -72,7 +76,10 @@
 * Changed code for each experiment type's trial page to update with number of trials on a live basis
 * Adjusted the UML to reflect my changes
 ### Parham
-* 
+* Implemented trial details such as the GeoLocation of the submitted trial, time submitted, etc.
+* Implemented experiment details such as the statistical information regarding the experiment (frequency of each outcome, how long should the experiment be available for, etc.)
+* Implemented the UI for trial details
+* Implemented the UI for experiment details
 ### Nafisa
 * Assisted Nathan with QR code generator and debugging errors
 * Created tests for model classes, some controller classes
